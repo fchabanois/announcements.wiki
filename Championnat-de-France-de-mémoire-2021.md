@@ -1,4 +1,4 @@
-Chers membres et sympathisants de l'association des sports de mémoire.
+Chers membres et sympathisants de l'association des sports de mémoire (https://asmemoire.fr).
 
 Nous sommes dans l'organisation de notre prochain championnat de France qui aura lieu le 16 et 17 octobre (weekend).
 
